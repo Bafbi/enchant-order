@@ -118,5 +118,17 @@
         "density": "Density",
         "breach": "Breach",
         "wind_burst": "Wind Burst"
+        ,
+        "double_jump": "Double Jump",
+        "wall_jump": "Wall Jump",
+        "safeguard": "Safeguard",
+        "starstruck": "Starstruck",
+        "vitality": "Vitality"
+        ,
+        "rubys_fire": "Rubys' Fire"
+        ,
+        "lightweight": "Lightweight"
+        ,
+        "end_veil": "End Veil"
     }
 }

@@ -261,6 +261,62 @@ var data = {
             incompatible: [],
             items: ["mace"]
         }
+        ,
+        double_jump: {
+            levelMax: "2",
+            weight: "2",
+            incompatible: [],
+            items: ["boots"]
+        }
+        ,
+        wall_jump: {
+            levelMax: "1",
+            weight: "1",
+            incompatible: [],
+            items: ["boots"]
+        }
+        ,
+        safeguard: {
+            levelMax: "1",
+            weight: "1",
+            incompatible: [],
+            items: ["chestplate"]
+        }
+        ,
+        starstruck: {
+            levelMax: "2",
+            weight: "2",
+            incompatible: [],
+            items: ["sword"]
+        }
+        ,
+        vitality: {
+            levelMax: "3",
+            weight: "2",
+            incompatible: [],
+            items: ["sword"]
+        }
+        ,
+        rubys_fire: {
+            levelMax: "1",
+            weight: "4",
+            incompatible: [],
+            items: ["pickaxe", "helmet", "chestplate", "leggings", "boots", "turtle_shell", "sword"]
+        }
+        ,
+        lightweight: {
+            levelMax: "3",
+            weight: "2",
+            incompatible: [],
+            items: ["helmet", "chestplate", "leggings", "boots"]
+        }
+        ,
+        end_veil: {
+            levelMax: "1",
+            weight: "4",
+            incompatible: [],
+            items: ["helmet"]
+        }
     },
     items: [
         'helmet',
